@@ -22,16 +22,16 @@
     "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
   },
   "dependencies": {
-    "@salla.sa/cli": "^3.2.30"
+    "@salla.sa/cli": "^3.2.69"
   },
   "devDependencies": {
-    "@salla.sa/app-functions-types": "^0.9.0",
+    "@salla.sa/app-functions-types": "^0.10.0",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.11.0",
-    "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.8.3",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.60.1",
-    "vitest": "^5.0.2"
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
